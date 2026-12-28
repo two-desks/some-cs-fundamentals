@@ -1,6 +1,6 @@
 # some-cs-fundamentals
 
-A deliberately simplified three-layer computing stackvirtual hardware, compiler, and operating systembuilt as a learning project.
+A deliberately simplified three-layer computing stack: virtual hardware, compiler, and operating systembuilt as a learning project.
 
 `fatherboard` intentionally leaves out hardware details such as L1 caches, RAM latency, and multicore execution so the core mechanics of compilation and OS design stay visible.
 
